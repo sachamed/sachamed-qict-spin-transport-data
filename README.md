@@ -17,6 +17,25 @@ The [supplement index](supplement-index.csv) maps the twenty chapters of the con
 
 Run the individual Python scripts with NumPy, SciPy and Matplotlib installed.
 
+### Balanced receiver ensembles and first-passage inference (SC10)
+
+The complete [SC10 directory](SC10-Receiver) contains the original twenty files from the scientific archive: exact rational encoder weights, receiver trajectories, binary outcome distributions, the figure, acquisition and statistical inference code, tests, documentation and the SHA-256 manifest. The [SC5 ideal-response design table](SC5-Identifiability/witness-design.csv) is included as an input dependency.
+
+From SC10-Receiver, install the dependencies in requirements.txt and run:
+
+    sha256sum -c SHA256SUMS.txt
+    python test_first_passage.py
+    python test_shot_bounds.py
+    python test_stratified_receiver.py
+
+For reconstruction and independent dense-circuit verification, extract SC3 from the complete scientific submission (or obtain the matching published source from [Rosenberg and Andersen, Zenodo 10957534](https://doi.org/10.5281/zenodo.10957534), CC BY 4.0). Place the original Delta=1_mu=0.0.pickle in SC3-Google/data beside the SC10 directory. Its SHA-256 must be 4deafc9b84da14287b1128e6ee5850c9110e64f22e1c1783c9be4b301b0a5fac. Use a separate working copy to regenerate files:
+
+    python verify.py ../SC3-Google/data
+    python receiver.py ../SC3-Google/data ../SC5-Identifiability
+    python plot.py
+
+See [SC10 reproduction instructions](SC10-Receiver/README.txt) for the full assumptions, frozen acquisition plan and count formats. The published conditional spin means are not shot-level measurements. SC10 reconstructs standardized mixtures of these means; the acquisition programs provide prospective finite-sample certification from all attempted shots.
+
 ### Charge-resolved transport and four-preparation experiment (SC11)
 
 The [SC11 directory](SC11-Sector) contains exact sector correlations, the fixed-charge preparation responses, the primal minimax certificate, binomial design, thermal reference constants and executable circuit-generation and acquisition procedures.

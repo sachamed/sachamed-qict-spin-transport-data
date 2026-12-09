@@ -14,7 +14,7 @@ III,S11,Moment-constrained inference and reciprocal parity,SC3,,144,147
 III,S12,Connected counting and instrument models,SC4;SC1,,148,152
 III,S14,Permutation references and finite-design witnesses,SC5;SC6,,153,157
 III,S18,Exact benchmarks, counting and experimental tables,SC1;SC3;SC4;SC5;SC6,,158,177
-III,S19,Balanced binary ensembles and first-passage inference,SC10,,178,183
+III,S19,Balanced binary ensembles and first-passage inference,SC10,SC10-Receiver,178,183
 IV,S15,Fixed-charge parity and thermal reference,SC7,,184,186
 IV,S16,Optimal compact encoding and randomized inference,SC8,,187,188
 IV,S17,Coherent sources and matched transport,SC9,,189,193
