@@ -1,21 +1,21 @@
-part,chapter,subject,archive,public_location
-I,S1,Operational definitions and locality,SC1,
-I,S3,Exclusion benchmarks and finite receiver laws,SC1,Q_SSEP_code/Block_receiver
-I,S4,Operator spreading and distinct detection regimes,SC1,
-I,S6,Microscopic projection and memory,SC1,
-I,S7,Finite-size diagnostics and hydrodynamic obstructions,SC1,
-I,S9,Detailed mathematical derivations and diagnostics,SC1,SC1_2026-11-25
-I,S13,Zero-field spectral criteria,SC1,
-II,S2,Tensor-network methods,SC1,
-II,S5,Receiver detection and numerical transport,SC1,
-II,S8,Coherent interacting receiver discrimination,SC1,XXZ_Exact_One_Magnon;XXZ_FiniteT_Local_Reset
-III,S10,Multipoint receiver response,SC2,
-III,S11,Moment-constrained inference and reciprocal parity,SC3,
-III,S12,Connected counting and instrument models,SC4;SC1,
-III,S14,Permutation references and finite-design witnesses,SC5;SC6,
-III,S18,Extended experimental tables and counting diagnostics,SC3;SC4;SC5;SC6,
-III,S19,Balanced binary ensembles and first-passage inference,SC10,
-IV,S15,Fixed-charge parity and thermal reference,SC7,
-IV,S16,Optimal compact encoding and randomized inference,SC8,
-IV,S17,Coherent sources and matched transport,SC9,
-IV,S20,Charge-resolved transport and optimal preparation design,SC11,SC11-Sector
+part,chapter,subject,archive,public_location,pdf_start,pdf_end
+I,S1,Operational definitions and locality,SC1,,2,4
+I,S3,Exclusion benchmarks and finite receiver laws,SC1,Q_SSEP_code/Block_receiver,5,10
+I,S4,Operator spreading and distinct detection regimes,SC1,,11,12
+I,S6,Microscopic projection and memory,SC1,,13,16
+I,S7,Finite-size diagnostics and hydrodynamic obstructions,SC1,,17,19
+I,S9,Detailed mathematical derivations and diagnostics,SC1,SC1_2026-11-25,20,99
+I,S13,Zero-field spectral criteria,SC1,,100,112
+II,S2,Tensor-network methods,SC1,,113,118
+II,S5,Receiver detection and numerical transport,SC1,,119,127
+II,S8,Coherent interacting receiver discrimination,SC1,XXZ_Exact_One_Magnon;XXZ_FiniteT_Local_Reset,128,140
+III,S10,Multipoint receiver response,SC2,,141,143
+III,S11,Moment-constrained inference and reciprocal parity,SC3,,144,147
+III,S12,Connected counting and instrument models,SC4;SC1,,148,152
+III,S14,Permutation references and finite-design witnesses,SC5;SC6,,153,157
+III,S18,Exact benchmarks, counting and experimental tables,SC1;SC3;SC4;SC5;SC6,,158,177
+III,S19,Balanced binary ensembles and first-passage inference,SC10,,178,183
+IV,S15,Fixed-charge parity and thermal reference,SC7,,184,186
+IV,S16,Optimal compact encoding and randomized inference,SC8,,187,188
+IV,S17,Coherent sources and matched transport,SC9,,189,193
+IV,S20,Charge-resolved transport and optimal preparation design,SC11,SC11-Sector,194,201

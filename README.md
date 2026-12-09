@@ -6,7 +6,7 @@ Research code and numerical records accompanying Mohamed SACHA's study of receiv
 
 This repository provides a public subset of the computational material. The complete scientific archive contains SC1–SC11, including the published conditional experimental data, numerical arrays, rational certificates and acquisition tools.
 
-The [supplement index](supplement-index.csv) maps the twenty chapters of the consolidated supplementary volume to their corresponding computational archives. The principal exclusion, coherent-front and thermal proofs are in the main article. The detailed mathematical derivations are in S9, the zero-field spectral criteria in S13, the extended numerical tables in S18 and the charge-resolved optimal preparation design in S20.
+The [supplement index](supplement-index.csv) maps the twenty chapters of the consolidated supplementary volume to their corresponding computational archives. The complete supplementary volume has 201 PDF pages, including its linked reading guide. The index records the inclusive continuous PDF page ranges for each chapter. S9 contains the complete detailed mathematical derivations (80 pages); S13 gives the zero-field spectral criteria; S18 contains the complete exact-benchmark and counting developments (20 pages); S20 gives the charge-resolved optimal preparation design.
 
 ### Exact exclusion and thermal benchmarks
 
